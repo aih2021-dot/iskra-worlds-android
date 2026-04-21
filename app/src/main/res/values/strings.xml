@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Iskra Worlds</string>
+    <string name="menu_tagline">Premium match-3 across fantasy, candy, crystal, and abstract worlds. Offline, polished, and always ad-free.</string>
+    <string name="product_pitch_title">Elegant depth, instant joy</string>
+    <string name="product_pitch_body">Build long cascades, trigger cinematic power-up chains, switch visual worlds, and chase three-star runs through a handcrafted campaign.</string>
+    <string name="play_now">Play</string>
+    <string name="leaderboard_title">Leaderboard</string>
+    <string name="settings_title">Settings</string>
+    <string name="theme_select_title">Theme</string>
+    <string name="language_select_title">Language</string>
+    <string name="sound_title">Sound</string>
+    <string name="sound_description">Enable tactile match and power-up feedback.</string>
+    <string name="language_system">System</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Russian</string>
+    <string name="language_turkish">Turkish</string>
+    <string name="theme_fantasy">Fantasy</string>
+    <string name="theme_candy">Candy</string>
+    <string name="theme_gems">Gems</string>
+    <string name="theme_abstract">Modern Abstract</string>
+    <string name="level_select_title">Select Level</string>
+    <string name="moves_short">moves</string>
+    <string name="selected_label">Selected</string>
+    <string name="tap_to_select">Tap to select</string>
+    <string name="back_action">Back</string>
+    <string name="restart_action">Restart</string>
+    <string name="shuffle_action">Shuffle (%1$d)</string>
+    <string name="score_label">Score</string>
+    <string name="moves_label">Moves</string>
+    <string name="combo_label">Combo</string>
+    <string name="objective_score">Score</string>
+    <string name="objective_frost">Frost</string>
+    <string name="objective_collect">Relics</string>
+    <string name="level_title">Level %1$d</string>
+    <string name="victory_title">World Cleared</string>
+    <string name="victory_body">A flawless chain. Your run is now on the local leaderboard.</string>
+    <string name="defeat_title">Try Again</string>
+    <string name="defeat_body">You ran out of moves, but the board is ready for a stronger next attempt.</string>
+    <string name="final_score_label">Final score: %1$d</string>
+    <string name="next_level_action">Next Level</string>
+    <string name="leaderboard_empty_title">No scores yet</string>
+    <string name="leaderboard_empty_body">Finish a level to start building your offline hall of fame.</string>
+    <string name="stars_combo_summary">%1$d stars • combo x%2$d</string>
+    <string name="no_ads_badge">No Ads</string>
+</resources>

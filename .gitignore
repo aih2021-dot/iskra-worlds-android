@@ -1,0 +1,27 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+local.properties
+captures/
+**/build/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing material
+/keystore/*
+!/keystore/keystore.properties.example
+*.jks
+*.keystore
+*.pem
+
+# Logs
+*.log
+
+# APK policy
+/APK/*
+!/APK/IskraWorlds-1.0.0-release.apk

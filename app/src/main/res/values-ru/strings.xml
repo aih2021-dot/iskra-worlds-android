@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Искра: Миры</string>
+    <string name="menu_tagline">Премиальный match-3 в мирах фэнтези, сладостей, кристаллов и абстракции. Полностью офлайн и без рекламы.</string>
+    <string name="product_pitch_title">Стильно, глубоко, мгновенно приятно</string>
+    <string name="product_pitch_body">Собирайте длинные каскады, запускайте зрелищные цепочки усилений, переключайте визуальные миры и проходите кампанию на три звезды.</string>
+    <string name="play_now">Играть</string>
+    <string name="leaderboard_title">Рекорды</string>
+    <string name="settings_title">Настройки</string>
+    <string name="theme_select_title">Тема</string>
+    <string name="language_select_title">Язык</string>
+    <string name="sound_title">Звук</string>
+    <string name="sound_description">Включить тактильную и звуковую отдачу от матчей и усилений.</string>
+    <string name="language_system">Системный</string>
+    <string name="language_english">Английский</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_turkish">Турецкий</string>
+    <string name="theme_fantasy">Фэнтези</string>
+    <string name="theme_candy">Сладости</string>
+    <string name="theme_gems">Самоцветы</string>
+    <string name="theme_abstract">Современная абстракция</string>
+    <string name="level_select_title">Выбор уровня</string>
+    <string name="moves_short">ходов</string>
+    <string name="selected_label">Выбрано</string>
+    <string name="tap_to_select">Нажмите для выбора</string>
+    <string name="back_action">Назад</string>
+    <string name="restart_action">Заново</string>
+    <string name="shuffle_action">Перемешать (%1$d)</string>
+    <string name="score_label">Очки</string>
+    <string name="moves_label">Ходы</string>
+    <string name="combo_label">Комбо</string>
+    <string name="objective_score">Очки</string>
+    <string name="objective_frost">Лёд</string>
+    <string name="objective_collect">Реликвии</string>
+    <string name="level_title">Уровень %1$d</string>
+    <string name="victory_title">Мир очищен</string>
+    <string name="victory_body">Идеальная цепочка. Ваш результат уже в локальной таблице рекордов.</string>
+    <string name="defeat_title">Попробуйте ещё раз</string>
+    <string name="defeat_body">Ходы закончились, но поле готово к более сильной следующей попытке.</string>
+    <string name="final_score_label">Итоговый счёт: %1$d</string>
+    <string name="next_level_action">Следующий уровень</string>
+    <string name="leaderboard_empty_title">Рекордов пока нет</string>
+    <string name="leaderboard_empty_body">Пройдите уровень, чтобы начать свою офлайн-галерею достижений.</string>
+    <string name="stars_combo_summary">%1$d звезды • комбо x%2$d</string>
+    <string name="no_ads_badge">Без рекламы</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Iskra Dünyaları</string>
+    <string name="menu_tagline">Fantastik, şeker, mücevher ve modern soyut dünyalarda premium bir match-3 deneyimi. Tamamen çevrimdışı ve reklamsız.</string>
+    <string name="product_pitch_title">Şık, derin ve anında tatmin edici</string>
+    <string name="product_pitch_body">Uzun kaskatlar kurun, sinematik güç zincirleri tetikleyin, görsel dünyalar arasında geçiş yapın ve kampanyayı üç yıldızla tamamlayın.</string>
+    <string name="play_now">Oyna</string>
+    <string name="leaderboard_title">Liderlik Tablosu</string>
+    <string name="settings_title">Ayarlar</string>
+    <string name="theme_select_title">Tema</string>
+    <string name="language_select_title">Dil</string>
+    <string name="sound_title">Ses</string>
+    <string name="sound_description">Eşleştirme ve güç patlamaları için sesli geri bildirimi aç.</string>
+    <string name="language_system">Sistem</string>
+    <string name="language_english">İngilizce</string>
+    <string name="language_russian">Rusça</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="theme_fantasy">Fantastik</string>
+    <string name="theme_candy">Şeker</string>
+    <string name="theme_gems">Mücevher</string>
+    <string name="theme_abstract">Modern Soyut</string>
+    <string name="level_select_title">Seviye Seç</string>
+    <string name="moves_short">hamle</string>
+    <string name="selected_label">Seçildi</string>
+    <string name="tap_to_select">Seçmek için dokun</string>
+    <string name="back_action">Geri</string>
+    <string name="restart_action">Yeniden Başlat</string>
+    <string name="shuffle_action">Karıştır (%1$d)</string>
+    <string name="score_label">Skor</string>
+    <string name="moves_label">Hamle</string>
+    <string name="combo_label">Kombo</string>
+    <string name="objective_score">Skor</string>
+    <string name="objective_frost">Buz</string>
+    <string name="objective_collect">Kalıntılar</string>
+    <string name="level_title">Seviye %1$d</string>
+    <string name="victory_title">Dünya Temizlendi</string>
+    <string name="victory_body">Kusursuz bir zincir. Sonucun artık yerel liderlik tablosunda.</string>
+    <string name="defeat_title">Tekrar Dene</string>
+    <string name="defeat_body">Hamlelerin bitti, ama tahta daha güçlü bir deneme için hazır.</string>
+    <string name="final_score_label">Final skor: %1$d</string>
+    <string name="next_level_action">Sonraki Seviye</string>
+    <string name="leaderboard_empty_title">Henüz skor yok</string>
+    <string name="leaderboard_empty_body">Çevrimdışı şöhret tablonu başlatmak için bir seviye bitir.</string>
+    <string name="stars_combo_summary">%1$d yıldız • kombo x%2$d</string>
+    <string name="no_ads_badge">Reklam Yok</string>
+</resources>
